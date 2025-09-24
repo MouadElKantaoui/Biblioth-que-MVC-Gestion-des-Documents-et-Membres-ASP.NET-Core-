@@ -1,0 +1,58 @@
+﻿@model List<BibliothequeMVC.Models.Document>
+
+@{
+    ViewData["Title"] = "Liste des documents";
+}
+
+<h2>Liste des documents</h2>
+
+@* <form asp-action="Rechercher" method="get" class="mb-3"> *@
+@*     <div class="input-group"> *@
+@*         <input type="text" name="titre" class="form-control" placeholder="Rechercher par titre..." value="@ViewBag.Recherche" /> *@
+@*         <button type="submit" class="btn btn-outline-primary">Rechercher</button> *@
+@*     </div> *@
+@* </form> *@
+
+<div class="d-flex justify-content-between mb-3">
+    <a class="btn btn-success" asp-action="Ajouter">Ajouter un nouveau livre</a>
+
+    <form asp-action="Rechercher" method="get" class="d-flex" style="max-width: 400px;">
+        <input type="text" name="titre" class="form-control me-2" placeholder="Rechercher par titre..." value="@ViewBag.Recherche" />
+        <button type="submit" class="btn btn-outline-primary">Rechercher</button>
+    </form>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Titre</th>
+            <th>Auteur</th>
+            <th>Année</th>
+            <th>Type</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var doc in Model)
+        {
+            <tr>
+                <td>@doc.Titre</td>
+                <td>@doc.Auteur</td>
+                <td>@doc.AnneePublication</td>
+                <td>@doc.GetType().Name</td>
+                <td>
+                    <a class="btn btn-info btn-sm text-white" asp-action="Details" asp-route-id="@doc.Id">Voir détails</a> | 
+                    <a class="btn btn-sm btn-warning" asp-action="Modifier" asp-route-id="@doc.Id">Modifier</a> |
+                    <form asp-action="Supprimer" asp-route-id="@doc.Id" method="post" style="display:inline;"
+                          onsubmit="return confirm('Voulez-vous vraiment supprimer ce document ?');">
+                        <button type="submit" class="btn btn-danger btn-sm">Supprimer</button>
+                    </form>
+                    
+
+
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

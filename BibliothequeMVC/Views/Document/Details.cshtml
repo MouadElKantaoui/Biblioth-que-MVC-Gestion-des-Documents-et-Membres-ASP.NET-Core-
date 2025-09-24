@@ -1,0 +1,16 @@
+﻿@model BibliothequeMVC.Models.Document
+
+@{
+    ViewData["Title"] = "Détails du document";
+}
+
+<h2>Détails du document</h2>
+
+<div>
+    <p><strong>Titre :</strong> @Model.Titre</p>
+    <p><strong>Auteur :</strong> @Model.Auteur</p>
+    <p><strong>Année de publication :</strong> @Model.AnneePublication</p>
+    <p><strong>Type :</strong> @Model.GetType().Name</p>
+</div>
+
+<a class="btn btn-secondary btn-sm" asp-action="Index">Retour à la liste</a>

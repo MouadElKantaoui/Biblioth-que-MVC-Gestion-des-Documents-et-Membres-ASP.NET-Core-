@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\controllers\\documentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\views\\document\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\views\\document\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\views\\document\\modifier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\views\\document\\modifier.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\views\\document\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\views\\document\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\views\\document\\ajouter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\views\\document\\ajouter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\models\\magazine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\models\\livre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|c:\\users\\mouad\\source\\repos\\bibliothequemvc\\bibliothequemvc\\models\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{092255B7-D5FB-46F1-A883-8C7969EEAE6D}|BibliothequeMVC\\BibliothequeMVC.csproj|solutionrelative:bibliothequemvc\\models\\documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Modifier.cshtml",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Modifier.cshtml",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Views\\Document\\Modifier.cshtml",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Modifier.cshtml",
+              "RelativeToolTip": "BibliothequeMVC\\Views\\Document\\Modifier.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T02:19:15.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ajouter.cshtml",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Ajouter.cshtml",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Views\\Document\\Ajouter.cshtml",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Ajouter.cshtml",
+              "RelativeToolTip": "BibliothequeMVC\\Views\\Document\\Ajouter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T02:15:14.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Index.cshtml",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Views\\Document\\Index.cshtml",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Index.cshtml",
+              "RelativeToolTip": "BibliothequeMVC\\Views\\Document\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T02:08:14.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Details.cshtml",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Views\\Document\\Details.cshtml",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Views\\Document\\Details.cshtml",
+              "RelativeToolTip": "BibliothequeMVC\\Views\\Document\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-08T02:06:31.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentController.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Controllers\\DocumentController.cs",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Controllers\\DocumentController.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Controllers\\DocumentController.cs",
+              "RelativeToolTip": "BibliothequeMVC\\Controllers\\DocumentController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwDAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T01:33:48.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Magazine.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Magazine.cs",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Models\\Magazine.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Magazine.cs",
+              "RelativeToolTip": "BibliothequeMVC\\Models\\Magazine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T01:31:50.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Livre.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Livre.cs",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Models\\Livre.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Livre.cs",
+              "RelativeToolTip": "BibliothequeMVC\\Models\\Livre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T01:31:29.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Documents.cs",
+              "DocumentMoniker": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Documents.cs",
+              "RelativeDocumentMoniker": "BibliothequeMVC\\Models\\Documents.cs",
+              "ToolTip": "C:\\Users\\mouad\\source\\repos\\BibliothequeMVC\\BibliothequeMVC\\Models\\Documents.cs",
+              "RelativeToolTip": "BibliothequeMVC\\Models\\Documents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-08T01:30:58.342Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
